@@ -1,0 +1,650 @@
+{
+  "entrySpaceId": "8b6e9823-246f-411d-9756-2b2718c88802",
+  "objects": {
+    "0fe7dde9-5d13-4c21-9be9-bb17e1ebc5af": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "0fe7dde9-5d13-4c21-9be9-bb17e1ebc5af",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "25dc1f7c-792a-42c4-9a05-80f35e66c361": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Sphere3D1/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Sphere3D1/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "25dc1f7c-792a-42c4-9a05-80f35e66c361",
+      "material": null,
+      "name": "PM3D_Sphere3D1",
+      "order": 1.3115923735878918,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        9.313225746154785e-10,
+        0.01576292049139738,
+        0.007948452839627862
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "261b1f06-f840-4db2-a7a7-4210eb5f740d": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.48,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Cylinder3D1/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Cylinder3D1/lod2.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "261b1f06-f840-4db2-a7a7-4210eb5f740d",
+      "material": null,
+      "name": "PM3D_Cylinder3D1",
+      "order": 6.311592373587892,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        0,
+        -0.014317937195301056,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "26c86fd1-919d-4c26-a328-1cc2e2662202": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.4,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Sphere3D1_3/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Sphere3D1_3/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "26c86fd1-919d-4c26-a328-1cc2e2662202",
+      "material": null,
+      "name": "PM3D_Sphere3D1_3",
+      "order": 5.311592373587892,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        -0.0001255673123523593,
+        0.008367281421669759,
+        0.008910874370485544
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "4316c8b6-f30b-4a97-980f-b50d75483802": {
+      "components": {},
+      "geometry": null,
+      "id": "4316c8b6-f30b-4a97-980f-b50d75483802",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "4cd75851-dde5-477f-883d-319d79d18b40": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 0.5625,
+        "height": 1
+      },
+      "id": "4cd75851-dde5-477f-883d-319d79d18b40",
+      "material": {
+        "color": "#ffffff",
+        "opacity": 0.98,
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/marcador2.mp4"
+        },
+        "roughness": 0,
+        "metalness": 1,
+        "inrePhysical": {
+          "transmission": 0,
+          "thickness": 0
+        },
+        "type": "video",
+        "wrap": "repeat"
+      },
+      "name": "marcador2",
+      "order": 0.8438435158246943,
+      "parentId": "c6d320ab-011d-4156-a220-027f0b642d8f",
+      "position": [
+        0,
+        0,
+        0.031
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "4f4815db-7df1-4d32-9d22-03a0aa3839c2": {
+      "components": {},
+      "geometry": null,
+      "id": "4f4815db-7df1-4d32-9d22-03a0aa3839c2",
+      "imageTarget": {
+        "name": "RABBIT"
+      },
+      "material": null,
+      "name": "Marcador · RABBIT",
+      "order": 5.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "930c72ee-93d4-4106-bc82-3c7414966de7": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.24,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Sphere3D1_2/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Sphere3D1_2/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "930c72ee-93d4-4106-bc82-3c7414966de7",
+      "material": null,
+      "name": "PM3D_Sphere3D1_2",
+      "order": 3.311592373587892,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        4.423782229423523e-9,
+        0.0064709080616012216,
+        0.006609154166653752
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7": {
+      "components": {},
+      "geometry": null,
+      "id": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "material": null,
+      "name": "rabbit",
+      "order": 0.06113212069930318,
+      "parentId": "4f4815db-7df1-4d32-9d22-03a0aa3839c2",
+      "position": [
+        0,
+        0,
+        0.973
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865475
+      ],
+      "scale": [
+        50,
+        50,
+        50
+      ]
+    },
+    "c6d320ab-011d-4156-a220-027f0b642d8f": {
+      "components": {},
+      "geometry": null,
+      "id": "c6d320ab-011d-4156-a220-027f0b642d8f",
+      "imageTarget": {
+        "name": "marcador2"
+      },
+      "material": null,
+      "name": "Marcador · marcador2",
+      "order": 4.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cfc119e9-2284-4c40-94b4-77615d927ea2": {
+      "components": {
+        "9bf424e6-09f0-4c21-beb9-855763c87c66": {
+          "id": "9bf424e6-09f0-4c21-beb9-855763c87c66",
+          "name": "inre-material-modelo",
+          "parameters": {
+            "conservarTexturas": true,
+            "offsetX": 0,
+            "offsetY": 0,
+            "repeatX": 1,
+            "repeatY": 1,
+            "wrap": "repeat"
+          }
+        },
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PolySphere/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PolySphere/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "cfc119e9-2284-4c40-94b4-77615d927ea2",
+      "material": {
+        "type": "basic",
+        "color": "#24e5ff",
+        "roughness": 0.4,
+        "metalness": 0
+      },
+      "name": "PolySphere",
+      "order": 0.31159237358789194,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        0,
+        0.016752013936638832,
+        -0.001871317159384489
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ed86ef24-116c-4835-8695-f56cafdf4854": {
+      "components": {},
+      "geometry": null,
+      "id": "ed86ef24-116c-4835-8695-f56cafdf4854",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "f257ce15-56eb-4ec7-bbd0-2ffa988addf5": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Sphere3D1_1/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Sphere3D1_1/lod2.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "f257ce15-56eb-4ec7-bbd0-2ffa988addf5",
+      "material": null,
+      "name": "PM3D_Sphere3D1_1",
+      "order": 2.311592373587892,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        0,
+        0.019692571833729744,
+        0.004709106055088341
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fc0320ce-f888-4ffa-aed2-b9afc379f90c": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.32,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/rabbit_PM3D_Cube3D1/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/rabbit_PM3D_Cube3D1/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "fc0320ce-f888-4ffa-aed2-b9afc379f90c",
+      "material": null,
+      "name": "PM3D_Cube3D1",
+      "order": 4.311592373587892,
+      "parentId": "bf3640a4-8a7a-4fb3-8219-c5d5efd5eef7",
+      "position": [
+        0,
+        0.025450078770518303,
+        0.005834815325215459
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "8b6e9823-246f-411d-9756-2b2718c88802": {
+      "activeCamera": "0fe7dde9-5d13-4c21-9be9-bb17e1ebc5af",
+      "id": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "name": "Espacio principal"
+    }
+  }
+}

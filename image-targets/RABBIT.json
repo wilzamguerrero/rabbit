@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/RABBIT_luminance.png",
+  "resources": {
+    "originalImage": "RABBIT_original.png",
+    "croppedImage": "RABBIT_cropped.png",
+    "thumbnailImage": "RABBIT_thumbnail.png",
+    "luminanceImage": "RABBIT_luminance.png"
+  },
+  "name": "RABBIT",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 79,
+    "width": 476,
+    "height": 634,
+    "isRotated": false,
+    "originalWidth": 634,
+    "originalHeight": 634
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795872993652,
+  "updated": 1795872993652
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "modelId": "rabbit_PM3D_Sphere3D1_1",
+  "name": "PM3D_Sphere3D1_1",
+  "sourceFormat": "usdz",
+  "bounds": {
+    "min": [
+      -0.006997170392423868,
+      -0.0031867846846580505,
+      -0.003186795860528946
+    ],
+    "max": [
+      0.006997170392423868,
+      0.0031867846846580505,
+      0.003186795860528946
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 0.008322959688936907
+  },
+  "analysis": {
+    "vertices": 17022,
+    "triangles": 32256,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 204264,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": true,
+    "hasVariedVertexColors": true,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      0.013994340784847736,
+      0.006373569369316101,
+      0.006373591721057892
+    ],
+    "boundingBox": {
+      "min": [
+        -0.006997170392423868,
+        -0.0031867846846580505,
+        -0.003186795860528946
+      ],
+      "max": [
+        0.006997170392423868,
+        0.0031867846846580505,
+        0.003186795860528946
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 1408392,
+    "estimatedGpuBytes": 1204128,
+    "issues": [
+      {
+        "code": "out-of-scale",
+        "severity": "warn",
+        "message": "Dimensiones muy pequeñas (1.4 cm). En AR puede verse diminuto."
+      }
+    ],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 14000,
+      "vertices": 7878,
+      "bytes": 484380,
+      "geometricError": 0.00001,
+      "screenSizeThreshold": 0.44
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 7000,
+      "vertices": 4316,
+      "bytes": 257900,
+      "geometricError": 0.00001,
+      "screenSizeThreshold": 0.18
+    },
+    {
+      "level": 2,
+      "path": "lod2.glb",
+      "triangles": 3500,
+      "vertices": 2527,
+      "bytes": 144340,
+      "geometricError": 0.00004,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 2,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}
