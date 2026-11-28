@@ -39,6 +39,63 @@
         1
       ]
     },
+    "232bb448-ca82-40d7-90d7-7a1d6f0da643": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.75,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.4,
+        "height": 1
+      },
+      "id": "232bb448-ca82-40d7-90d7-7a1d6f0da643",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/marcador1.mp4"
+        },
+        "inreMaterial": "marcador1"
+      },
+      "name": "Cilindro",
+      "order": 0.38271646817048943,
+      "parentId": "4eeafbd9-8764-42ed-877e-6e0cc9a22533",
+      "position": [
+        0,
+        -1.1102230246251565e-16,
+        0.5000000000000001
+      ],
+      "rotation": [
+        0.7071067811865477,
+        0,
+        0,
+        0.7071067811865477
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shadow": {
+        "castShadow": true,
+        "receiveShadow": true
+      },
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
     "25dc1f7c-792a-42c4-9a05-80f35e66c361": {
       "components": {
         "__inre_aparicion__": {
@@ -291,6 +348,34 @@
         "loop": true,
         "paused": false
       }
+    },
+    "4eeafbd9-8764-42ed-877e-6e0cc9a22533": {
+      "components": {},
+      "geometry": null,
+      "id": "4eeafbd9-8764-42ed-877e-6e0cc9a22533",
+      "imageTarget": {
+        "name": "marcador1"
+      },
+      "material": null,
+      "name": "Marcador · marcador1",
+      "order": 6.5,
+      "parentId": "8b6e9823-246f-411d-9756-2b2718c88802",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
     },
     "4f4815db-7df1-4d32-9d22-03a0aa3839c2": {
       "components": {},
