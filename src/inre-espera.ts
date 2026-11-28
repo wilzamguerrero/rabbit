@@ -6,7 +6,7 @@
  * lienzo. Si algo falla dentro, se retira sola para no dejar la pantalla tapada.
  */
 
-const MARCADORES = ["marcador2","RABBIT","marcador1"]
+const MARCADORES = ["RABBIT","marcador1","marcador2"]
 
 /**
  * Cuenta las descargas en curso de archivos del proyecto (assets/ o blobs) para
@@ -97,6 +97,56 @@ if (typeof MutationObserver === 'function' && document.body !== null) {
       })
     }
   }).observe(document.body, {childList: true})
+}
+
+/*
+ * ┌─ Escritorio y visores (Meta Quest): la página «ábrelo en el móvil» ──────────┐
+ * │ Con World Effects la cámara lleva desktop y headset en disabled, así que el  │
+ * │ motor arranca con allowedDevices mobile. En un PC o en el navegador de las   │
+ * │ Quest no abre ninguna sesión: no hay requesting ni hasVideo, onCameraStatus- │
+ * │ Change no llega nunca, y @8thwall/landing-page pinta su página con el QR     │
+ * │ (.landing8-container, z-index 815; #almostthereContainer, 820).              │
+ * │                                                                             │
+ * │ Esta capa tiene 2147483646: tapaba esa página, y como el cierre de seguridad │
+ * │ solo retira con la cámara abierta, se quedaba en «Cargando experiencia…»     │
+ * │ para siempre. Ahora la página sube por encima (CSS) y la capa se retira.     │
+ * │ landing-page monta un div vacío en body y renderiza dentro con preact: por   │
+ * │ eso se observa el subárbol y no solo los hijos directos.                     │
+ * └─────────────────────────────────────────────────────────────────────────────┘
+ */
+const SELECTOR_ATERRIZAJE = '.landing8-container, #almostthereContainer'
+let paginaAterrizaje = document.querySelector(SELECTOR_ATERRIZAJE) !== null
+const oyentesAterrizaje = new Set<() => void>()
+
+if (!paginaAterrizaje && typeof MutationObserver === 'function' && document.body !== null) {
+  const observador = new MutationObserver(() => {
+    if (document.querySelector(SELECTOR_ATERRIZAJE) === null) {
+      return
+    }
+    paginaAterrizaje = true
+    observador.disconnect()
+    for (const fn of oyentesAterrizaje) {
+      fn()
+    }
+  })
+  observador.observe(document.body, {childList: true, subtree: true})
+}
+
+/** Por qué no arrancó la cámara, según el dispositivo. */
+const motivoSinCamara = (): string => {
+  const ua = navigator.userAgent
+  if (/OculusBrowser|Quest|Pico|Wolvic|HTC Vive/i.test(ua)) {
+    return 'Las gafas de realidad virtual (Meta Quest y similares) no entregan la imagen '
+      + 'de su cámara al navegador, así que no pueden reconocer marcadores ni rastrear '
+      + 'el entorno. Abre este enlace en un móvil Android o iPhone.'
+  }
+  if (!/Android|iPhone|iPad|iPod|Mobile/i.test(ua)
+    && !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+    return 'Esta experiencia de realidad aumentada está hecha para el móvil. Abre este '
+      + 'enlace en un teléfono Android o iPhone.'
+  }
+  return 'La cámara no llegó a arrancar. Recarga la página; si sigue igual, ábrela en '
+    + 'Chrome o Safari (no desde un lector de QR) y revisa los permisos de cámara.'
 }
 
 /** El motor, tal como lo ve este archivo. */
@@ -300,6 +350,10 @@ const crearCapa = (): {raiz: HTMLElement, titulo: HTMLElement, pista: HTMLElemen
       .prompt-box-8w, .immersive-enter-button-8w, .immersive-background-8w {
         z-index: 2147483647 !important;
       }
+      /* Escritorio y visores: la página «ábrelo en el móvil» (ver paginaAterrizaje). */
+      .landing8-container, #almostthereContainer {
+        z-index: 2147483647 !important;
+      }
   `
 
   if (existente !== null) {
@@ -432,6 +486,13 @@ const montar = () => {
   }
 
   oyentesDescarga.add(actualizarTextoFlotante)
+
+  // El dispositivo no es compatible y el motor ya enseña su página con el QR.
+  if (paginaAterrizaje) {
+    retirar()
+    return
+  }
+  oyentesAterrizaje.add(retirar)
 
   const avisar = (texto: string) => {
     const actual = arrancar()
@@ -658,6 +719,18 @@ const montar = () => {
     }
   }
   window.setTimeout(revisarCierreSeguro, sinMarcadores ? 3500 : 35000)
+
+  /*
+   * Si el motor no llega ni a pedir la cámara (el estado sigue en «inicial», sin aviso
+   * de sensores de iOS ni página de aterrizaje), no va a pasar nada más: se explica
+   * en vez de girar para siempre. Pasa en escritorio y en visores como las Quest.
+   */
+  window.setTimeout(() => {
+    if (!retirada && !errorAparecido && !paginaAterrizaje
+      && estadoCamara === 'inicial' && avisoSensores === 'ninguno') {
+      avisar(motivoSinCamara())
+    }
+  }, 12000)
 }
 
 /*

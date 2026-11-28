@@ -1,7 +1,7 @@
 import * as ecs from '@8thwall/ecs'
-import marcador0 from '../image-targets/marcador2.json'
-import marcador1 from '../image-targets/RABBIT.json'
-import marcador2 from '../image-targets/marcador1.json'
+import marcador0 from '../image-targets/RABBIT.json'
+import marcador1 from '../image-targets/marcador1.json'
+import marcador2 from '../image-targets/marcador2.json'
 
 /**
  * Carga los marcadores de imagen en el motor, y se queda vigilando que sigan puestos.

@@ -123,6 +123,14 @@
     .prompt-box-8w, .immersive-enter-button-8w, .immersive-background-8w {
       z-index: 2147483647 !important;
     }
+    /*
+     * Escritorio y visores (Meta Quest): el motor no abre la cámara y enseña la página
+     * «ábrelo en el móvil» con su QR (z-index 815/820). Tapada, la experiencia se
+     * quedaba en «Cargando experiencia…» para siempre. Ver paginaAterrizaje.
+     */
+    .landing8-container, #almostthereContainer {
+      z-index: 2147483647 !important;
+    }
   </style>
 
   <script crossorigin="anonymous" src="./external/runtime/runtime.js"></script>
